@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandman Syndicate</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Yellowtail&family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: private, nocturnal, a members-only door
+   IDEA: an after-hours venue entrance: one lit door, a key code, then the rooms
+   PICTURE: the rose-gold orb glowing over a dark horizon
+   COLOUR and TYPE: plum-black #110b0f, rose-gold #f2a48a, mint #6fe3c1; Space Grotesk + Inter
+   LAYOUT: one centred column: orb, name, key field, then two room cards after unlock */
+:root{color-scheme:dark;--bg:#110b0f;--panel:#1b1218;--ink:#f6ece8;--dim:#b9a6a8;--gold:#f2a48a;--mint:#6fe3c1;--line:#3a2630}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100dvh;background:radial-gradient(900px 600px at 50% 18%,#2d1622 0,transparent 65%),linear-gradient(transparent 70%,#1a0f15),var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;display:grid;place-items:center;padding:40px 18px;overflow-x:clip}
+main{width:min(560px,100%);text-align:center;display:grid;gap:18px;justify-items:center}
+svg{width:clamp(130px,30vw,190px);height:auto;filter:drop-shadow(0 0 28px #f2a48a66)}
+.core{transform-origin:60px 60px;animation:b 4.5s ease-in-out infinite}.ring{transform-origin:60px 60px;animation:s 30s linear infinite}
+@keyframes b{50%{transform:scale(1.08);opacity:.85}}@keyframes s{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.core,.ring{animation:none}}
+h1{font:700 clamp(36px,8vw,52px)/1.05 'Space Grotesk',sans-serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0;color:var(--dim)}
+form{display:flex;gap:10px;width:100%;flex-wrap:wrap}
+input{flex:1 1 220px;font:600 20px 'Space Grotesk';letter-spacing:.3em;text-transform:uppercase;text-align:center;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-height:54px}
+button,.room{font:700 16px 'Space Grotesk';border-radius:16px;min-height:54px;cursor:pointer}
+button{background:var(--gold);color:#2a1119;border:0;padding:0 24px;flex:1 1 120px}
+input:focus,button:focus-visible,.room:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+#msg{min-height:22px;color:#ff8a7a;font-size:14px}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;width:100%}
+.rooms[hidden]{display:none}
+.room{display:block;text-align:left;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:18px 20px;transition:border-color .2s}
+.room:hover{border-color:var(--gold)}.room span{display:block;font:400 14px Inter;color:var(--dim);margin-top:4px}
+.room b{color:var(--gold)}
+small{color:#7f6b70;font-size:13px}
+.logo{display:grid;justify-items:center;gap:0;margin:0 0 6px;line-height:.9;text-align:center}
+.chrome{font-family:'Bungee',Impact,sans-serif;font-weight:400;text-transform:lowercase;letter-spacing:-.01em;background:linear-gradient(180deg,#fffaff 0%,#eadcff 30%,#a893d6 48%,#6f5aa6 54%,#d9ccff 72%,#9f88d4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(1px 1px 0 #ff4fae) drop-shadow(1px 1px 0 #ff3fa4) drop-shadow(1px 1px 0 #f52d98) drop-shadow(1px 1px 0 #e81e8b) drop-shadow(1px 1px 0 #d6127e) drop-shadow(1px 1px 0 #c20a71) drop-shadow(0 0 14px #ff3fa488)}
+.script{font-family:'Yellowtail',cursive;font-weight:400;text-transform:lowercase;background:linear-gradient(180deg,#fffaff 0%,#d9ccff 45%,#7d68b8 55%,#efe6ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;transform:rotate(-7deg);margin-top:-.15em;padding:0 .2em;filter:drop-shadow(1px 1px 0 #ff3fa4) drop-shadow(1px 1px 0 #e81e8b) drop-shadow(1px 1px 0 #c20a71) drop-shadow(0 0 10px #ff3fa4aa)}
+</style></head><body>
+<main>
+ <svg viewBox="0 0 120 120" aria-hidden="true"><defs>
+  <radialGradient id="g1" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#fff7f2"/><stop offset=".35" stop-color="#ffd0bb"/><stop offset=".75" stop-color="#f2a48a"/><stop offset="1" stop-color="#b85d63"/></radialGradient>
+  <radialGradient id="g2"><stop offset=".55" stop-color="#f2a48a" stop-opacity=".35"/><stop offset="1" stop-color="#f2a48a" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="60" cy="60" r="58" fill="url(#g2)"/>
+  <g class="ring" fill="none" stroke="#6fe3c1" stroke-opacity=".55"><circle cx="60" cy="60" r="44" stroke-dasharray="3 9" stroke-width="2"/><circle cx="60" cy="60" r="50" stroke-dasharray="40 20 6 20"/></g>
+  <circle class="core" cx="60" cy="60" r="30" fill="url(#g1)"/><circle cx="51" cy="50" r="7" fill="#fff" opacity=".55"/></svg>
+ <h1 class="logo"><span class="chrome" style="font-size:clamp(44px,12vw,78px)">sandman</span><span class="chrome" style="font-size:clamp(36px,10vw,64px)">syndicate</span><span class="script" style="font-size:clamp(42px,11vw,70px)">private club</span></h1>
+ <p id="lead">Step inside. Just bring your name.</p>
+ 
+ <p id="msg" role="alert"></p>
+ <div class="rooms" id="rooms">
+  <a class="room" href="https://claude.ai/artifact/L7wxu2K1YCcG17aZGSm997"><b>Enter HQ</b> · everything<span>Virtual office, Lumen, daily reports, events board, AI agent</span></a>
+  <a class="room" href="https://claude.ai/artifact/L7wxu2K1YCcG17aZGSm997"><b>Guests</b> · invited<span>Sign in with your free Claude account, then use the key code</span></a>
+ </div>
+ <small>Opens with a free Claude account. Guests: ask Duke for an invite.</small>
+</main>
+
+</body></html>
